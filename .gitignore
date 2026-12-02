@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# C++
+*.o
+*.exe
+*.out
+build/
+
+# macOS
+.DS_Store
