@@ -49,7 +49,7 @@ def demonstrate_object(obj: Employee) -> None:
     print(f"Демонстрация объекта класса: {type(obj).__name__}")
     print("=" * 55)
 
-    # Вывод характеристик и расчетов (внутри вызывается print(self), т.е. __str__)
+    
     obj.display_info()
     print(f"Чистый годовой доход (net): {obj.calculate_net_annual_income():,.2f} руб.")
     print("=" * 55)
